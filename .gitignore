@@ -2,7 +2,7 @@
 __pycache__/
 *.py[cod]
 
-# Virtual environments
+# Virtual environments develop环境修改的
 .venv/
 venv/
 env/
